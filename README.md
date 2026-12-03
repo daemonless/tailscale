@@ -17,13 +17,8 @@ Zero-config mesh VPN built on WireGuard — securely connect your devices withou
 | **Source** | [https://github.com/tailscale/tailscale](https://github.com/tailscale/tailscale) |
 | **Website** | [https://tailscale.com/](https://tailscale.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -98,6 +93,14 @@ Save the files above, then run `appjail-director up`.
 
 
 
+### Fjord
+
+Install and manage **Tailscale** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install tailscale
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -133,6 +136,12 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Path | Description |
 |------|-------------|
 | `/config` | State directory (tailscaled.state) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
