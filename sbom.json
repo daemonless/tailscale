@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:39:38Z",
+  "generated": "2026-12-13T23:10:12Z",
   "image": "tailscale",
   "tags": {
     "pkg": {
@@ -676,9 +676,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "1.106.4",
+      "app_version": "1.106.4_1",
       "arch": "amd64",
-      "generated": "2026-12-11T00:21:32Z",
+      "generated": "2026-12-13T23:09:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -967,7 +967,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.4"
+            "version": "1.106.4_1"
           }
         ],
         "go": [
@@ -1319,7 +1319,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "tailscale.com",
