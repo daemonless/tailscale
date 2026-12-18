@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T23:05:26Z",
+  "generated": "2026-12-18T15:44:10Z",
   "image": "tailscale",
   "tags": {
     "pkg": {
@@ -676,9 +676,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "1.106.4_1",
+      "app_version": "1.106.6",
       "arch": "amd64",
-      "generated": "2026-12-13T23:09:49Z",
+      "generated": "2026-12-18T15:43:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -925,7 +925,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -967,7 +967,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.4_1"
+            "version": "1.106.6"
           }
         ],
         "go": [
@@ -1069,7 +1069,7 @@
           {
             "name": "github.com/creack/pty",
             "purl": "",
-            "version": "v1.1.24"
+            "version": "v1.1.25-0.20260601142114-9246436fffe8"
           },
           {
             "name": "github.com/digitalocean/go-smbios",
