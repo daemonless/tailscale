@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T15:44:10Z",
+  "generated": "2026-12-19T17:52:31Z",
   "image": "tailscale",
   "tags": {
     "pkg": {
-      "app_version": "1.106.6",
+      "app_version": "1.106.7",
       "arch": "amd64",
-      "generated": "2026-12-17T23:04:42Z",
+      "generated": "2026-12-19T17:51:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.6"
+            "version": "1.106.7"
           }
         ],
         "go": [
