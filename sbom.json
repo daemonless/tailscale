@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:52:31Z",
+  "generated": "2026-12-21T09:19:54Z",
   "image": "tailscale",
   "tags": {
     "pkg": {
@@ -676,9 +676,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "1.106.6",
+      "app_version": "1.106.7",
       "arch": "amd64",
-      "generated": "2026-12-18T15:43:14Z",
+      "generated": "2026-12-21T09:19:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -967,7 +967,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.6"
+            "version": "1.106.7"
           }
         ],
         "go": [
