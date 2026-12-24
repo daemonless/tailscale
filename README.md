@@ -143,7 +143,7 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
 | `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
 **Base:** FreeBSD 15.1
 
