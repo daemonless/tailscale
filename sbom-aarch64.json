@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T10:39:37Z",
+  "generated": "2026-12-25T12:33:15Z",
   "image": "tailscale",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "1.106.4_1",
+      "app_version": "1.106.7",
       "arch": "aarch64",
-      "generated": "2026-12-24T10:37:57Z",
+      "generated": "2026-12-25T12:31:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.4_1"
+            "version": "1.106.7"
           }
         ],
         "go": [
@@ -396,7 +396,7 @@
           {
             "name": "github.com/creack/pty",
             "purl": "",
-            "version": "v1.1.24"
+            "version": "v1.1.25-0.20260601142114-9246436fffe8"
           },
           {
             "name": "github.com/digitalocean/go-smbios",
@@ -676,9 +676,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.106.4_1",
+      "app_version": "1.106.7",
       "arch": "aarch64",
-      "generated": "2026-12-24T10:38:02Z",
+      "generated": "2026-12-25T12:31:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -967,7 +967,7 @@
               "BSD3CLAUSE"
             ],
             "name": "tailscale",
-            "version": "1.106.4_1"
+            "version": "1.106.7"
           }
         ],
         "go": [
@@ -1069,7 +1069,7 @@
           {
             "name": "github.com/creack/pty",
             "purl": "",
-            "version": "v1.1.24"
+            "version": "v1.1.25-0.20260601142114-9246436fffe8"
           },
           {
             "name": "github.com/digitalocean/go-smbios",
